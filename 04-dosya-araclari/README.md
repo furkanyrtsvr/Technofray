@@ -10,4 +10,6 @@ Hızlı dönüştürücüde **Örnek görselle dene** seçeneğini aç. PNG gör
 
 PDF üzerinde çalışmak için dosyanı seç, döndürülecek sayfaları ve açıyı belirle. **Uygula** ile işlemi tamamla, ardından **Sonucu indir** ile yeni kopyayı kaydet.
 
-Bu klasör kullanım rehberini içerir. Kaynak kodu herkese açık değildir.
+## Dosyaların gizliliği
+
+Uygulamanın açıklamasına göre dosyalar cihazda işlenir. Bu klasör kullanım rehberini içerir.

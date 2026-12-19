@@ -1,0 +1,1 @@
+export const NRF52_WASM_SHA256="97d83e2fbd80f5490767da2d6cc86aecea395a53f77d971b8dc4788606dfd15b";

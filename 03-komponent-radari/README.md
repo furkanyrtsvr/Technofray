@@ -4,7 +4,7 @@
 
 **Elektronik parçaların fiyatını ve kargo dahil sepet tutarını karşılaştır.**
 
-[Uygulamayı aç](https://www.technofray.space/komponent_radari) · [Kaynak kodu](https://github.com/furkanyrtsvr/komponent-radari) · [Sabitlenen sürüm](https://github.com/furkanyrtsvr/komponent-radari/tree/1cdd34d70caa0511490b78d585f5d556477a444d)
+[Uygulamayı aç](https://www.technofray.space/komponent_radari) · [Kaynak kodu](./src/)
 
 Parçayı model koduyla ara. Ürün tipini ve paketini kontrol edip ihtiyacın olan adedi sepete ekle. Akıllı sepet ekranında kargo dahil toplam maliyeti karşılaştır.
 

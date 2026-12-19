@@ -11,12 +11,12 @@ Bir aracı doğrudan açmak için son sütunu, örnek kullanım ve kaynaklar iç
 | [Komponent Radarı](./03-komponent-radari/) | Elektronik parçaların fiyatını ve kargo dahil sepet tutarını karşılaştır. | [Uygulamayı aç](https://www.technofray.space/komponent_radari) |
 | [Dosya Araçları](./04-dosya-araclari/) | PDF sayfalarını düzenle, görselleri dönüştür ve medya araçlarına eriş. | [Uygulamayı aç](https://www.technofray.space/pdf-araclari/) |
 
-## Kaynakları bilgisayara alma
+## Kaynakları indirme
 
-Herkese açık kaynak depoları her proje klasörünün **src** dizinine Git alt modülü olarak bağlanır. Kodları da indirmek için aşağıdaki komutu kullan.
+Her projenin rehberi kendi klasöründe, kaynak dosyaları **src** altında bulunur. Alt modül kurulumu gerekmez.
 
 ~~~bash
-git clone --recurse-submodules https://github.com/furkanyrtsvr/Technofray.git
+git clone https://github.com/furkanyrtsvr/Technofray.git
 ~~~
 
-Ana depoyu önceden indirdiysen depo dizininde `git submodule update --init --recursive` komutunu çalıştır. Her alt modül belirli bir commit'e bağlıdır. En son değişiklikler için ilgili projenin kaynak bağlantısını izle.
+Dosya Araçları klasöründe yalnızca kullanım rehberi ve canlı uygulama bağlantısı bulunur.

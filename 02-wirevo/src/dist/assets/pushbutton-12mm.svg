@@ -1,0 +1,18 @@
+<!-- Original Wirevo artwork. Original 12 mm footprint dimensions and pin positions retained. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="67.28314960629922" height="45.35433070866142" viewBox="0 0 67.28314960629922 45.35433070866142">
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1"><stop stop-color="#465462"/><stop offset="1" stop-color="#141c26"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#c4ced7"/><stop offset=".35" stop-color="#718391"/><stop offset=".6" stop-color="#a5b5c2"/><stop offset="1" stop-color="#536776"/></linearGradient>
+    <linearGradient id="cap" x2=".3" y2="1"><stop stop-color="#657887"/><stop offset="1" stop-color="#17232e"/></linearGradient>
+  </defs>
+  <path d="M.4 10.8H13V15H.4ZM.4 29.8H13V34H.4ZM54 10.8H66.94V15H54ZM54 29.8H66.94V34H54Z" fill="url(#metal)" stroke="#536676" stroke-width=".6"/>
+  <rect x="11.25" y="0.65" width="44.8" height="44.1" rx="2" fill="url(#case)" stroke="#101822" stroke-width="1.1"/>
+  <rect x="13.55" y="2.9499999999999997" width="40.199999999999996" height="39.5" rx="1.2" fill="url(#metal)" stroke="#cbd5df" stroke-width=".6"/>
+  <g fill="#23323f" stroke="#c9d4df" stroke-width=".5">
+    <circle cx="15.75" cy="5.15" r="1.4"/><circle cx="51.55" cy="5.15" r="1.4"/>
+    <circle cx="15.75" cy="40.25" r="1.4"/><circle cx="51.55" cy="40.25" r="1.4"/>
+  </g>
+  <circle cx="33.65" cy="22.65" r="14.200000000000001" fill="#101a24" stroke="#536b7e" stroke-width=".75"/>
+  <circle cx="33.65" cy="22.25" r="12.3" fill="url(#cap)" stroke="#aebdca" stroke-width="0.7"/>
+  <path d="M24.793999999999997 17.115A9.840000000000002 9.840000000000002 0 0 1 42.506 17.115" fill="none" stroke="#d1dce6" stroke-opacity=".45" stroke-width=".7" stroke-linecap="round"/>
+<!--078:start--><g data-art078="physical-refinement" pointer-events="none"><path d="M14.4 4H52.3M14.4 4V38" fill="none" stroke="#eef3f2" stroke-width="0.5" opacity=".6"/><path d="M19 22.6A14.6 14.6 0 0 1 33.6 8.2" fill="none" stroke="#aab7bc" stroke-width="0.55" opacity=".55"/><g data-art080="button"><path d="M12.4 8V36M54.6 8V36" fill="none" stroke="#e6e8dd" stroke-width="1" /><path d="M14 14H16M14 31H16M51.1 14H53.1M51.1 31H53.1" fill="none" stroke="#687371" stroke-width="1.2" /><path d="M21 14.3Q25 9.9 31 9.4" fill="none" stroke="#aeb6b0" stroke-width="0.55" opacity=".7"/></g></g><!--078:end--></svg>
