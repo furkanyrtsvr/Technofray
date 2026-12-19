@@ -106,7 +106,7 @@
 - `npm run build`: başarılı; uygulama kabuğu 445 dosya, yaklaşık19.7 MB. Derleyici ayrı cache'tedir. Son cache/i18n/supply/ortak proje kontrolü: **36/36** geçti.
 - Tarayıcı/IAB: F411 C17 yeni dahili ADC örneği arayüzden oluşturuldu, derlendi ve gerçek worker ile çalıştı. 65°C/2.4V için TEMP_RAW1067 / VREF_RAW1502 / VBAT_RAW745. Yenileme ve TR/EN geçişi sıcaklık/VBAT ve USART8× seçimini korudu. PA4 NSS etkin işlevler arasında; eksik SCK/MISO/MOSI uyarısı doğru. İlk tarayıcı kontrolü worker payload filtresindeki ayar kaybını yakaladı; üretim aktarım fonksiyonu ve native worker testleriyle düzeltildi.
 - GitHub çalışma kopyasında `npm run build` ve değişen STM32/runtime/worker/pin/SPI örnekleri ile i18n/cache/ortak proje grubunun tamamı: **125/125** geçti.
-- [0.61 koşuları — Git geçmişi](https://github.com/furkanyrtsvr/wirevo/blob/89926da32f6060dc985bbc582477ae1df99cccd7/docs/qa/LATEST_RUN.txt). Tüm STM32 silikonu, fiziksel USB/CAN ağı ve yerel ARM MicroPython doğrulandı iddiası yoktur.
+- [0.61 koşuları — Git geçmişi](https://github.com/furkanyrtsvr/Technofray/blob/89926da32f6060dc985bbc582477ae1df99cccd7/docs/qa/LATEST_RUN.txt). Tüm STM32 silikonu, fiziksel USB/CAN ağı ve yerel ARM MicroPython doğrulandı iddiası yoktur.
 
 
 - [0.59 STM32 teknik kabulü](QA_0.59.md): Son kapsamlı regresyon 1331/1331; ayrıca ayrı FIFO ve son saat/USB kontrolleri. Bu sayılar farklı koşulardaki sonuçlardır.

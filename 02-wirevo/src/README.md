@@ -6,7 +6,7 @@ AVR, ESP32, STM32 veya Tiva C kartıyla bir proje başlat. Devreni kurup C/C++ k
 
 ### Sürüm durumu
 
-Technofray arayüzü ve [GitHub yayını](https://github.com/furkanyrtsvr/wirevo/releases/tag/v0.114.1) **0.114.1** olarak işaretli. Canlı dağıtım Technofray teması ve Basys 3 ile ilgili kod içeriyor. Sürüm etiketi paketlerin birebir aynı olduğunu göstermiyor.
+Technofray arayüzü ve [GitHub yayını](https://github.com/furkanyrtsvr/Technofray/tree/main/02-wirevo/src/docs) **0.114.1** olarak işaretli. Canlı dağıtım Technofray teması ve Basys 3 ile ilgili kod içeriyor. Sürüm etiketi paketlerin birebir aynı olduğunu göstermiyor.
 
 ## 0.114.0 — NimBLE güvenli BLE klavye
 

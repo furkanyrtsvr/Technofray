@@ -1,6 +1,6 @@
 # Komponent Radarı — GitHub yayını
 
-[GitHub deposu](https://github.com/furkanyrtsvr/komponent-radari) · [Canlı uygulama](https://komponent-radari.equalwood4.chatgpt.site/)
+[GitHub deposu](https://github.com/furkanyrtsvr/Technofray/tree/main/03-komponent-radari/src) · [Canlı uygulama](https://komponent-radari.equalwood4.chatgpt.site/)
 
 Komponent Radarı, Türkiye’de elektronik komponent fiyat karşılaştırması, açıklama destekli ürün eşleştirmesi ve kargo dahil sepet optimizasyonu sunar. Projenin önceki adı En Ucuzu Burada idi.
 

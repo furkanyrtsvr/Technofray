@@ -73,7 +73,7 @@ Sekiz ARM profilde hardware/irq.h exclusive handler, NVIC enable/pending/clear/p
 
 ADC FIFO/run/round-robin/divider/IRQ yardımcıları eklendi; FIFO boşalınca IRQ temizlenir, START_ONCE kendini temizler ve kanal seçimi ilerler. Pico bağlantıları panelinde sıcaklık, VSYS ve USB VBUS girdileri proje ayarlarına kaydedilir. Sıcaklık sensörü etkinleştirilmelidir. W/WH'de CS seçiliyken VSYS ölçümü ADC hatası verir. Girdiler deterministiktir; analog/termal güç simülasyonu değildir.
 
-CYW43 backplane üzerinden SDIO/ARM/SRAM IOCTRL/RESETCTRL ve banka göre ayrı SRAM PDA kontrol kayıtları okunup yazılabilir. ARM çekirdeği veya firmware başlatılmaz; F2 hazır/başarılı WLAN cevabı uydurulmaz. Tam SRAM banka geometrisi ve OTP bilinmeyen kayıtlar olarak kalır. Önceki IRQ/ADC/VBUS ve bütün backplane kayıtlarının yokluğuna ilişkin notlar tarihsel sürüm kapsamıdır. Güncel destek sınırları ve sürüm açıklaması: [v0.89](https://github.com/furkanyrtsvr/wirevo/blob/main/docs/RELEASE_0.89.md) (GitHub kaynak dağıtımı).
+CYW43 backplane üzerinden SDIO/ARM/SRAM IOCTRL/RESETCTRL ve banka göre ayrı SRAM PDA kontrol kayıtları okunup yazılabilir. ARM çekirdeği veya firmware başlatılmaz; F2 hazır/başarılı WLAN cevabı uydurulmaz. Tam SRAM banka geometrisi ve OTP bilinmeyen kayıtlar olarak kalır. Önceki IRQ/ADC/VBUS ve bütün backplane kayıtlarının yokluğuna ilişkin notlar tarihsel sürüm kapsamıdır. Güncel destek sınırları ve sürüm açıklaması: [v0.89](https://github.com/furkanyrtsvr/Technofray/blob/main/02-wirevo/src/docs/RELEASE_0.89.md) (GitHub kaynak dağıtımı).
 
 ## Henüz desteklenmeyenler
 
