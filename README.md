@@ -1,12 +1,10 @@
 # Komponent Radarı
 
-Türkiye’de elektronik komponent ve hobi elektroniği mağazalarını karşılaştıran, ürün ihtiyacından kargo dahil alışveriş planı oluşturan Türkçe web uygulaması.
+[Komponent Radarı'nı aç](https://www.technofray.space/komponent_radari)
+
+Bir parçayı arat, ürün tipini ve paketini doğrula, ardından ihtiyacın olan adedi sepete ekle. **Akıllı sepet** ile kargo dahil toplam maliyeti karşılaştırabilirsin.
 
 Amaç, aynı parçayı farklı adlarla satan mağazaları bulmak ve bir sepeti hangi mağazalardan almanın daha ekonomik olduğunu göstermektir. Yalnız ortak model kodu aynı ürün demek değildir: CH340 entegresi, USB–TTL dönüştürücü ve CH340 kullanan geliştirme kartı ayrı ürünlerdir.
-
-[Yayımlanan uygulama](https://komponent-radari.equalwood4.chatgpt.site/)
-
-[GitHub deposu](https://github.com/furkanyrtsvr/komponent-radari)
 
 ## Görseller
 
