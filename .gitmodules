@@ -1,0 +1,9 @@
+[submodule "01-cihaz-analiz/src"]
+	path = 01-cihaz-analiz/src
+	url = https://github.com/furkanyrtsvr/cihaz-analiz.git
+[submodule "02-wirevo/src"]
+	path = 02-wirevo/src
+	url = https://github.com/furkanyrtsvr/wirevo.git
+[submodule "03-komponent-radari/src"]
+	path = 03-komponent-radari/src
+	url = https://github.com/furkanyrtsvr/komponent-radari.git
