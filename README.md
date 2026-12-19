@@ -1,4 +1,8 @@
-# CihazAnaliz
+# Cihaz Analiz
+
+[İşlev testlerini aç](https://www.technofray.space/cihaz-analiz/)
+
+Klavye, fare veya ekranı kontrol etmek için canlı çalışma alanında ilgili testi seç. Yalnızca başlattığın test çalışır. Fotoğraflı değerlendirmeyi de içeren kabul akışı için aşağıdaki iki yerel servisi birlikte çalıştır.
 
 **Cihazın ön ve arka fotoğraflarını değerlendirerek görsel incelemeyi ve işlev testlerini bir cihaz kabul akışında birleştiren Python/Flask prototipi.** Projenin hedefi, cihazların bir otomat/kiosk üzerinden değerlendirilmesine temel oluşturmaktır.
 
