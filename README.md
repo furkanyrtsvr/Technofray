@@ -1,8 +1,12 @@
 # Wirevo
 
-Tarayıcıda devre kurma, kod derleme, mikrodenetleyici simülasyonu ve hata ayıklama. **0.114.1**.
+[Wirevo'yu aç](https://www.technofray.space/wirevo/) · [Kılavuz](https://www.technofray.space/wirevo/guide.html) · [PDF (0.110.0)](dist/manual/Wirevo-Kullanim-Kilavuzu-v0.110.0.pdf)
 
-**[Uygulamayı aç](https://wirevo-furka.equalwood4.chatgpt.site/)** · **[Kullanım kılavuzu](https://wirevo-furka.equalwood4.chatgpt.site/guide.html)** · **[PDF indir](dist/manual/Wirevo-Kullanim-Kilavuzu-v0.110.0.pdf)**
+AVR, ESP32, STM32 veya Tiva C kartıyla bir proje başlat. Devreni kurup C/C++ kodunu derle ve simülasyonu çalıştır. Çalışmanı JSON veya ZIP olarak dışa aktarabilirsin.
+
+### Sürüm durumu
+
+Technofray arayüzü ve [GitHub yayını](https://github.com/furkanyrtsvr/wirevo/releases/tag/v0.114.1) **0.114.1** olarak işaretli. Canlı dağıtım Technofray teması ve Basys 3 ile ilgili kod içeriyor. Sürüm etiketi paketlerin birebir aynı olduğunu göstermiyor.
 
 ## 0.114.0 — NimBLE güvenli BLE klavye
 
